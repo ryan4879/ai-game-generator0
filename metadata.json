@@ -1,0 +1,5 @@
+{
+  "name": "AI Game Generator",
+  "description": "An application that generates playable games from a text description using AI. Users can choose a programming language, preview the game, download the code, and get a guide on how to publish it.",
+  "requestFramePermissions": []
+}
